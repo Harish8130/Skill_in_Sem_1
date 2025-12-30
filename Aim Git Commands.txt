@@ -1,0 +1,12 @@
+Aim: Git Commands 
+
+Commands used in Git to initialize, add , checking status,
+push, pull..
+
+git init 
+git add.
+git status
+git commit -m
+git pull
+git push
+git remote add origin
